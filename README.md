@@ -70,3 +70,7 @@ Unit tests cover each adapter (field mapping, name splitting, availability, XML 
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+---
+
+Made by [Fatih İnci](https://fatihinci.com).
