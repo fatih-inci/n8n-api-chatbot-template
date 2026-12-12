@@ -1,6 +1,6 @@
 # n8n-api-chatbot-template
 
-[![CI](https://github.com/fatih255/n8n-api-chatbot-template/actions/workflows/ci.yml/badge.svg)](https://github.com/fatih255/n8n-api-chatbot-template/actions/workflows/ci.yml)
+[![CI](https://github.com/fatih-inci/n8n-api-chatbot-template/actions/workflows/ci.yml/badge.svg)](https://github.com/fatih-inci/n8n-api-chatbot-template/actions/workflows/ci.yml)
 
 An n8n workflow template that answers chatbot questions by querying library catalog APIs that all work differently, normalizing the records and asking an LLM to answer with sources.
 
